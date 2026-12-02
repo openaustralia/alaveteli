@@ -45,6 +45,8 @@
 /vendor/bundle
 /vendor/data/
 
+/config/credentials.yml.enc
+/config/master.key
 # Claude Code's local per-project notes, settings, worktrees and scheduler lock
 /CLAUDE.local.md
 /.claude/*.local*
